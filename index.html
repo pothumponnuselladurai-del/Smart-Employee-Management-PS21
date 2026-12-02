@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Employee Management</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header><div><span class="eyebrow">PS21 · MICROservices DEMO</span><h1>Smart Employee Management</h1><p>Manage employees and daily attendance in one place.</p></div></header>
+  <main>
+    <section class="stats">
+      <article class="stat"><span>Total employees</span><strong id="total">0</strong></article>
+      <article class="stat"><span>Attendance records</span><strong id="records">0</strong></article>
+    </section>
+    <section class="panel">
+      <h2>Add employee</h2>
+      <form id="employeeForm">
+        <input id="name" placeholder="Employee name" required>
+        <input id="email" type="email" placeholder="Email address" required>
+        <input id="department" placeholder="Department" value="General">
+        <button>Add employee</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+    <section class="panel">
+      <div class="section-head"><h2>Employees</h2><button class="secondary" onclick="loadData()">Refresh</button></div>
+      <div class="table-wrap"><table><thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Department</th><th>Attendance</th></tr></thead><tbody id="employees"></tbody></table></div>
+    </section>
+    <section class="panel">
+      <h2>Recent attendance</h2>
+      <div class="table-wrap"><table><thead><tr><th>Employee ID</th><th>Date</th><th>Status</th><th>Marked at</th></tr></thead><tbody id="attendance"></tbody></table></div>
+    </section>
+    <footer>Smart Employee Management System · Build with GraftCode · PS21</footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
